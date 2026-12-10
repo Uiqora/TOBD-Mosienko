@@ -1,0 +1,22 @@
+﻿Признак 1,Признак 2,r
+Area,ConvexArea,0.9999
+Compactness,ShapeFactor3,0.9987
+Perimeter,EquivDiameter,0.9915
+AspectRation,Compactness,-0.9876
+ConvexArea,EquivDiameter,0.9853
+Area,EquivDiameter,0.9850
+Eccentricity,ShapeFactor3,-0.9811
+AspectRation,ShapeFactor3,-0.9785
+Perimeter,MajorAxisLength,0.9776
+Eccentricity,Compactness,-0.9703
+Perimeter,ConvexArea,0.9679
+Area,Perimeter,0.9669
+MajorAxisLength,EquivDiameter,0.9623
+Area,MinorAxisLength,0.9520
+MinorAxisLength,ConvexArea,0.9518
+MinorAxisLength,EquivDiameter,0.9492
+MinorAxisLength,ShapeFactor1,-0.9472
+MajorAxisLength,ConvexArea,0.9334
+Area,MajorAxisLength,0.9326
+AspectRation,Eccentricity,0.9242
+Perimeter,MinorAxisLength,0.9143

@@ -1,0 +1,17 @@
+﻿Признак,Важность
+Perimeter,0.0953
+ShapeFactor1,0.0951
+Compactness,0.0915
+ShapeFactor3,0.0863
+MinorAxisLength,0.0811
+Eccentricity,0.0719
+ConvexArea,0.0714
+MajorAxisLength,0.0682
+AspectRation,0.0647
+EquivDiameter,0.0604
+roundness,0.0580
+Area,0.0550
+ShapeFactor2,0.0422
+ShapeFactor4,0.0297
+Solidity,0.0184
+Extent,0.0107

@@ -1,0 +1,16 @@
+﻿Модель,Истинный сорт,Предсказан как,Число ошибок,"Доля от класса, %"
+Логистическая регрессия,DERMASON,SIRA,54,7.6164
+Логистическая регрессия,SIRA,DERMASON,43,8.1594
+Логистическая регрессия,BARBUNYA,CALI,18,6.7925
+Логистическая регрессия,DERMASON,SEKER,13,1.8336
+Логистическая регрессия,HOROZ,CALI,12,3.2258
+KNN,DERMASON,SIRA,50,7.0522
+KNN,SIRA,DERMASON,45,8.5389
+KNN,BARBUNYA,CALI,21,7.9245
+KNN,DERMASON,SEKER,15,2.1157
+KNN,SEKER,SIRA,13,3.2020
+Random Forest,SIRA,DERMASON,56,10.6262
+Random Forest,DERMASON,SIRA,43,6.0649
+Random Forest,BARBUNYA,CALI,17,6.4151
+Random Forest,CALI,BARBUNYA,12,3.6810
+Random Forest,HOROZ,CALI,11,2.9570
